@@ -6,7 +6,7 @@ pytest>=7.0.0
 pytest-cov>=4.0.0
 pytest-mock>=3.8.0
 pytest-xdist>=3.8.0
-pytest-benchmark>=5.3.0
+pytest-benchmark>=5.3.1
 
 # Code quality
 black>=22.0.0
@@ -17,8 +17,8 @@ pre-commit>=2.20.0
 bandit>=1.7.0
 
 # Type checking
-types-PyYAML>=6.0.12.20260906
-types-requests>=2.33.0.20261006
+types-PyYAML>=6.0.12.20261122
+types-requests>=2.33.0.20261030
 
 # Documentation
 sphinx>=5.0.0
