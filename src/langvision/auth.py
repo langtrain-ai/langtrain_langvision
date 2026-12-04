@@ -32,7 +32,7 @@ except ImportError:
 
 # API configuration
 # Allow overriding for local development (e.g. http://localhost:3000)
-API_BASE_URL = os.environ.get("LANGTRAIN_API_URL", "https://api.langtrain.xyz")
+API_BASE_URL = os.environ.get("LANGTRAIN_API_URL", "https://api.langtrain.dev")
 AUTH_ENDPOINT = f"{API_BASE_URL}/api/v1/auth/api-keys/validate"
 USAGE_ENDPOINT = f"{API_BASE_URL}/api/v1/usage"
 
@@ -260,7 +260,7 @@ def print_usage_info():
 def interactive_login():
     """Interactive login flow."""
     if RICH_AVAILABLE:
-        console.print(Panel("Enter your API Key from [cyan]https://langtrain.xyz[/]", title="🔐 Login", border_style="cyan"))
+        console.print(Panel("Enter your API Key from [cyan]https://langtrain.dev[/]", title="🔐 Login", border_style="cyan"))
         api_key = console.input("[bold]API Key:[/] ")
     else:
         api_key = input("Enter API Key: ")

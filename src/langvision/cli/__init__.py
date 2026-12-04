@@ -136,7 +136,7 @@ def check_auth_and_usage(command_type: str = "general") -> bool:
         console.print(Panel(
             "[bold error]Authentication Required[/]\n\n"
             "This Langtrain tool requires an active session.\n"
-            "1. Get your key at: [underline primary]https://langtrain.xyz[/]\n"
+            "1. Get your key at: [underline primary]https://langtrain.dev[/]\n"
             "2. Run: [bold success]langvision auth login[/]\n\n"
             "[muted]Or set LANGVISION_API_KEY env var[/]",
             border_style="error",
@@ -158,7 +158,7 @@ def check_auth_and_usage(command_type: str = "general") -> bool:
             console.print(Panel(
                 f"[bold error]Usage Limit Exceeded[/]\n\n"
                 f"You have used {usage['commands_used']}/{usage['commands_limit']} commands.\n"
-                "Please upgrade your plan at: [underline primary]https://billing.langtrain.xyz[/]",
+                "Please upgrade your plan at: [underline primary]https://billing.langtrain.dev[/]",
                 border_style="error"
             ))
             return False
@@ -179,7 +179,7 @@ def handle_auth_command(args):
     if args.auth_action == 'login':
         console.print(Panel(
             "Please enter your Langvision API Key.\n"
-            "[muted]You can find this in your dashboard at https://langtrain.xyz[/]",
+            "[muted]You can find this in your dashboard at https://langtrain.dev[/]",
             title="🔐 Authentication",
             border_style="secondary"
         ))

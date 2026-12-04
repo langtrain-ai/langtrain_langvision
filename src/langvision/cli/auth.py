@@ -18,7 +18,7 @@ CONFIG_FILE = CONFIG_DIR / "config.json"
 USAGE_FILE = CONFIG_DIR / "usage.json"
 
 # API endpoint for validation (can be configured)
-API_BASE_URL = "https://api.langtrain.xyz"
+API_BASE_URL = "https://api.langtrain.dev"
 
 
 class AuthenticationError(Exception):
@@ -122,7 +122,7 @@ class LangvisionAuth:
         
         API keys should follow format: lv-xxxx-xxxx-xxxx-xxxx
         For now, we do local validation. In production, this would
-        call the langtrain.xyz API.
+        call the langtrain.dev API.
         """
         key = api_key or self.api_key
         if not key:
@@ -216,7 +216,7 @@ def require_auth(func):
         if not usage["within_limits"]:
             raise UsageLimitError(
                 f"Usage limit exceeded. You've used {usage['commands_used']} commands this month.\n"
-                f"Upgrade your plan at https://billing.langtrain.xyz"
+                f"Upgrade your plan at https://billing.langtrain.dev"
             )
         return func(*args, **kwargs)
     return wrapper
