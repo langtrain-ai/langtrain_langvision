@@ -46,7 +46,7 @@ class JobStatus(Enum):
 @dataclass
 class ServerConfig:
     """Configuration for server connection."""
-    base_url: str = "https://api.langtrain.xyz"
+    base_url: str = "https://api.langtrain.dev"
     api_version: str = "api/v1"
     timeout: int = 30
     max_retries: int = 3

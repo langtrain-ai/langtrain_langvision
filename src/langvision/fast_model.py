@@ -149,12 +149,12 @@ class VisionRemoteJob:
 class LangvisionServerClient:
     """
     Thin HTTP client for langtrain-server's training API
-    (https://api.langtrain.xyz/api/v1/training/...), authenticated with an
+    (https://api.langtrain.dev/api/v1/training/...), authenticated with an
     API key in the X-API-Key header. Vision runs use the same routes as text
     runs, with task="vision".
     """
 
-    DEFAULT_BASE_URL = "https://api.langtrain.xyz"
+    DEFAULT_BASE_URL = "https://api.langtrain.dev"
     API_PREFIX = "/api/v1"
 
     def __init__(self, api_key: str, base_url: Optional[str] = None):

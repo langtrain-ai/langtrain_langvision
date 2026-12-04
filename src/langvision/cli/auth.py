@@ -18,7 +18,7 @@ CONFIG_FILE = CONFIG_DIR / "config.json"
 USAGE_FILE = CONFIG_DIR / "usage.json"
 
 # API endpoint for validation (can be configured)
-API_BASE_URL = "https://api.langtrain.xyz"
+API_BASE_URL = "https://api.langtrain.dev"
 
 
 class AuthenticationError(Exception):
@@ -122,7 +122,7 @@ class LangvisionAuth:
         
         API keys should follow format: lv-xxxx-xxxx-xxxx-xxxx
         For now, we do local validation. In production, this would
-        call the langtrain.xyz API.
+        call the langtrain.dev API.
         """
         key = api_key or self.api_key
         if not key:
