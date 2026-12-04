@@ -158,7 +158,7 @@ def check_auth_and_usage(command_type: str = "general") -> bool:
             console.print(Panel(
                 f"[bold error]Usage Limit Exceeded[/]\n\n"
                 f"You have used {usage['commands_used']}/{usage['commands_limit']} commands.\n"
-                "Please upgrade your plan at: [underline primary]https://billing.langtrain.dev[/]",
+                "Please upgrade your plan at: [underline primary]https://billing.langtrain.xyz[/]",
                 border_style="error"
             ))
             return False
