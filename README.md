@@ -146,9 +146,11 @@ trainer.train_from_file("training_data.jsonl")
 ## 🤝 Community
 
 <p align="center">
-  <a href="https://discord.gg/langtrain">Discord</a> •
-  <a href="https://twitter.com/langtrainai">Twitter</a> •
-  <a href="https://langtrain.dev">Website</a>
+  <a href="https://www.langtrain.dev">Website</a> •
+  <a href="https://x.com/LangtrainAI">X (@LangtrainAI)</a> •
+  <a href="https://www.linkedin.com/company/langtrain">LinkedIn</a> •
+  <a href="https://www.youtube.com/@langtrain-dev">YouTube</a> •
+  <a href="https://huggingface.co/Langtrain">Hugging Face</a>
 </p>
 
 ---

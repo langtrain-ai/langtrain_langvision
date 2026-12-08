@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://pypi.org/project/langvision/"><img src="https://img.shields.io/pypi/v/langvision?label=PyPI&logo=pypi" alt="PyPI"></a>
   <a href="https://pypi.org/project/langvision/"><img src="https://img.shields.io/pypi/dm/langvision?label=Downloads&logo=python" alt="Downloads"></a>
-  <a href="https://twitter.com/10Priteshraj"><img src="https://img.shields.io/twitter/follow/10Priteshraj?style=social" alt="Twitter Follow"></a>
+  <a href="https://x.com/LangtrainAI"><img src="https://img.shields.io/twitter/follow/LangtrainAI?style=social" alt="Follow @LangtrainAI on X"></a>
 </p>
 
 ---
@@ -45,7 +45,7 @@ We LOVE the community and contributions are always welcome!
 ## 🌐 Connect
 
 - [PyPI Project](https://pypi.org/project/langvision/)
-- [Twitter: @10Priteshraj](https://twitter.com/10Priteshraj)
+- [X: @LangtrainAI](https://x.com/LangtrainAI)
 - [GitHub Organization](https://github.com/langtrain-ai)
 
 ---
