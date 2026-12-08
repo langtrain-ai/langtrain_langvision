@@ -87,8 +87,8 @@ gpu = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/langtrain-ai/langtrain_langvision"
-Documentation = "https://github.com/langtrain-ai/langtrain_langvision/tree/main/docs"
+Homepage = "https://www.langtrain.dev/langvision"
+Documentation = "https://www.langtrain.dev/docs/langvision/vision"
 Repository = "https://github.com/langtrain-ai/langtrain_langvision"
 "Bug Tracker" = "https://github.com/langtrain-ai/langtrain_langvision/issues"
 "Source Code" = "https://github.com/langtrain-ai/langtrain_langvision"
