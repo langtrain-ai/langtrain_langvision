@@ -89,10 +89,10 @@ gpu = [
 [project.urls]
 Homepage = "https://www.langtrain.dev/langvision"
 Documentation = "https://www.langtrain.dev/docs/langvision/vision"
-Repository = "https://github.com/langtrain-ai/langtrain_langvision"
-"Bug Tracker" = "https://github.com/langtrain-ai/langtrain_langvision/issues"
-"Source Code" = "https://github.com/langtrain-ai/langtrain_langvision"
-Changelog = "https://github.com/langtrain-ai/langtrain_langvision/blob/main/CHANGELOG.md"
+Repository = "https://github.com/langtrain-dev/langtrain_langvision"
+"Bug Tracker" = "https://github.com/langtrain-dev/langtrain_langvision/issues"
+"Source Code" = "https://github.com/langtrain-dev/langtrain_langvision"
+Changelog = "https://github.com/langtrain-dev/langtrain_langvision/blob/main/CHANGELOG.md"
 
 [project.scripts]
 langvision-finetune = "langvision.cli.finetune:main"
