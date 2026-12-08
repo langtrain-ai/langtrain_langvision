@@ -175,7 +175,7 @@ PACKAGE_METADATA = {
     "description": "Modular Vision LLMs with Efficient LoRA Fine-Tuning",
     "author": __author__,
     "email": __email__,
-    "url": "https://github.com/langtrain-ai/langtrain_langvision",
+    "url": "https://github.com/langtrain-dev/langtrain_langvision",
     "license": "MIT",
     "python_requires": ">=3.8",
 } 

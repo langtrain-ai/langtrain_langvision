@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/langtrain-ai/langtrain/main/static/langtrain-use-dark.png">
-    <img alt="Langvision Logo" src="https://raw.githubusercontent.com/langtrain-ai/langtrain/main/static/langtrain-white.png" width="full" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/langtrain-dev/langtrain/main/static/langtrain-use-dark.png">
+    <img alt="Langvision Logo" src="https://raw.githubusercontent.com/langtrain-dev/langtrain/main/static/langtrain-white.png" width="full" />
   </picture>
 </p>
 
@@ -36,9 +36,9 @@ pip install langvision
 
 We LOVE the community and contributions are always welcome!
 
-- [Open issues](https://github.com/langtrain-ai/langtrain/issues)
-- [Pull requests](https://github.com/langtrain-ai/langtrain/pulls)
-- [Docs issues](https://github.com/langtrain-ai/langtrain/issues)
+- [Open issues](https://github.com/langtrain-dev/langtrain/issues)
+- [Pull requests](https://github.com/langtrain-dev/langtrain/pulls)
+- [Docs issues](https://github.com/langtrain-dev/langtrain/issues)
 
 ---
 
@@ -46,7 +46,7 @@ We LOVE the community and contributions are always welcome!
 
 - [PyPI Project](https://pypi.org/project/langvision/)
 - [X: @LangtrainAI](https://x.com/LangtrainAI)
-- [GitHub Organization](https://github.com/langtrain-ai)
+- [GitHub Organization](https://github.com/langtrain-dev)
 
 ---
 
