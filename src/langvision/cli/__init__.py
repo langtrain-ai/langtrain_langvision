@@ -31,12 +31,12 @@ __version__ = "0.1.42"  # Keep in sync with pyproject.toml
 
 # Langtrain Branding Theme
 langtrain_theme = Theme({
-    "primary": "bold #3B82F6",    # Langtrain Blue
-    "secondary": "#06B6D4",       # Cyan
-    "accent": "#8B5CF6",          # Purple
-    "success": "#10B981",         # Green
-    "warning": "#F59E0B",         # Amber
-    "error": "#EF4444",           # Red
+    "primary": "bold #ff8a3d",    # Langtrain signal
+    "secondary": "#86bdf0",       # Sky
+    "accent": "#8fe3c8",          # Mint
+    "success": "#8fe3c8",         # Mint
+    "warning": "#f6bd4a",         # Amber
+    "error": "#f87478",           # Rose
     "muted": "dim white",
     "info": "white"
 })
