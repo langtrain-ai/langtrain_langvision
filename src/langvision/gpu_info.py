@@ -353,22 +353,22 @@ def _print_jupyter(info: GPUInfo) -> None:
         return
 
     def badge(ok: bool, label: str, detail: str = "") -> str:
-        color = "#22c55e" if ok else "#6b7280"
+        color = "#8fe3c8" if ok else "#a1a5a4"
         icon = "✓" if ok else "✗"
-        d = f" <span style='color:#94a3b8;font-size:11px'>{detail}</span>" if detail else ""
+        d = f" <span style='color:#bec0c0;font-size:11px'>{detail}</span>" if detail else ""
         return (
             f"<span style='display:inline-flex;align-items:center;gap:6px;margin:2px 0'>"
             f"<span style='color:{color};font-weight:900'>{icon}</span>"
-            f"<span style='color:#e2e8f0;font-size:13px'>{label}</span>{d}</span>"
+            f"<span style='color:#e2e3e3;font-size:13px'>{label}</span>{d}</span>"
         )
 
     mps_warn = ""
     if info.has_mps:
         mps_warn = (
-            "<div style='margin-top:10px;padding:8px 12px;background:#1e293b;"
-            "border-left:3px solid #fbbf24;border-radius:6px;font-size:12px;color:#fbbf24'>"
+            "<div style='margin-top:10px;padding:8px 12px;background:#1b1f1e;"
+            "border-left:3px solid #f6bd4a;border-radius:6px;font-size:12px;color:#f6bd4a'>"
             "⚠ MPS: Some vision models may need CPU fallback for fp16 ops. "
-            "Set <code style='background:#0f172a;padding:2px 6px;border-radius:4px'>"
+            "Set <code style='background:#050606;padding:2px 6px;border-radius:4px'>"
             "PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0</code> if you hit OOM."
             "</div>"
         )
@@ -376,47 +376,47 @@ def _print_jupyter(info: GPUInfo) -> None:
     fa2_hint = ""
     if not info.flash_attn_available and info.has_cuda and info.supports_flash_attention_2:
         fa2_hint = (
-            "<div style='margin-top:10px;padding:8px 12px;background:#1e293b;"
-            "border-left:3px solid #fbbf24;border-radius:6px;font-size:12px;color:#fbbf24'>"
+            "<div style='margin-top:10px;padding:8px 12px;background:#1b1f1e;"
+            "border-left:3px solid #f6bd4a;border-radius:6px;font-size:12px;color:#f6bd4a'>"
             "💡 Install flash-attn for 2–4× faster attention (language decoder): "
-            "<code style='background:#0f172a;padding:2px 6px;border-radius:4px'>"
+            "<code style='background:#050606;padding:2px 6px;border-radius:4px'>"
             "pip install flash-attn --no-build-isolation</code>"
             "</div>"
         )
 
-    accel_color = "#60a5fa" if not info.is_cpu_only else "#fbbf24"
+    accel_color = "#8fe3c8" if not info.is_cpu_only else "#f6bd4a"
 
     html = f"""
-<div style="font-family:'JetBrains Mono',monospace;background:#050505;
+<div style="font-family:'JetBrains Mono',monospace;background:#080909;
             border:1px solid rgba(96,165,250,0.2);border-radius:16px;
             padding:24px 28px;margin:12px 0;max-width:700px">
-  <div style="color:#60a5fa;font-size:22px;font-weight:900;letter-spacing:-0.5px;margin-bottom:4px">
+  <div style="color:#ff8a3d;font-size:22px;font-weight:900;letter-spacing:-0.5px;margin-bottom:4px">
     langvision
   </div>
-  <div style="color:#475569;font-size:12px;margin-bottom:20px">
+  <div style="color:#a7aaa9;font-size:12px;margin-bottom:20px">
     Vision LLMs · Unsloth-compatible API
   </div>
 
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
     <div>
-      <div style="color:#64748b;font-size:11px;font-weight:700;letter-spacing:0.1em;margin-bottom:10px">HARDWARE</div>
+      <div style="color:#a7aaa9;font-size:11px;font-weight:700;letter-spacing:0.1em;margin-bottom:10px">HARDWARE</div>
       <div style="color:{accel_color};font-weight:700;font-size:13px">{_accel_label(info)}</div>
       {mps_warn}
     </div>
     <div>
-      <div style="color:#64748b;font-size:11px;font-weight:700;letter-spacing:0.1em;margin-bottom:10px">RECOMMENDED</div>
-      <div style="color:#94a3b8;font-size:12px;line-height:1.8">
-        dtype: <span style="color:#60a5fa">{info.recommended_dtype}</span><br>
-        attention: <span style="color:#60a5fa">{info.recommended_attn}</span><br>
-        4-bit: <span style="color:#60a5fa">{info.recommended_load_in_4bit}</span><br>
-        max_seq_len: <span style="color:#60a5fa">{info.recommended_max_seq_length}</span><br>
-        image_size: <span style="color:#60a5fa">{info.recommended_image_size}</span>
+      <div style="color:#a7aaa9;font-size:11px;font-weight:700;letter-spacing:0.1em;margin-bottom:10px">RECOMMENDED</div>
+      <div style="color:#bec0c0;font-size:12px;line-height:1.8">
+        dtype: <span style="color:#ff8a3d">{info.recommended_dtype}</span><br>
+        attention: <span style="color:#ff8a3d">{info.recommended_attn}</span><br>
+        4-bit: <span style="color:#ff8a3d">{info.recommended_load_in_4bit}</span><br>
+        max_seq_len: <span style="color:#ff8a3d">{info.recommended_max_seq_length}</span><br>
+        image_size: <span style="color:#ff8a3d">{info.recommended_image_size}</span>
       </div>
     </div>
   </div>
 
   <div style="border-top:1px solid rgba(255,255,255,0.06);margin:16px 0 14px"></div>
-  <div style="color:#64748b;font-size:11px;font-weight:700;letter-spacing:0.1em;margin-bottom:10px">KERNEL STACK</div>
+  <div style="color:#a7aaa9;font-size:11px;font-weight:700;letter-spacing:0.1em;margin-bottom:10px">KERNEL STACK</div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 24px;font-size:13px">
     {badge(info.flash_attn_available, "FlashAttention 2", "decoder only, 2–4×")}
     {badge(info.bitsandbytes_available, "BitsAndBytes 4-bit")}

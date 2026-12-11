@@ -233,8 +233,8 @@ def print_usage_info():
         
         if RICH_AVAILABLE:
             from rich.table import Table
-            table = Table(title="Langvision Usage", box=box.ROUNDED, title_style="bold cyan")
-            table.add_column("Metric", style="cyan", no_wrap=True)
+            table = Table(title="Langvision Usage", box=box.ROUNDED, title_style="bold #86bdf0")
+            table.add_column("Metric", style="#86bdf0", no_wrap=True)
             table.add_column("Used", style="white", justify="right")
             table.add_column("Limit", style="white", justify="right")
             table.add_column("Remaining", style="green", justify="right")
@@ -260,7 +260,7 @@ def print_usage_info():
 def interactive_login():
     """Interactive login flow."""
     if RICH_AVAILABLE:
-        console.print(Panel("Enter your API Key from [cyan]https://langtrain.dev[/]", title="🔐 Login", border_style="cyan"))
+        console.print(Panel("Enter your API Key from [#86bdf0]https://langtrain.dev[/]", title="🔐 Login", border_style="#86bdf0"))
         api_key = console.input("[bold]API Key:[/] ")
     else:
         api_key = input("Enter API Key: ")
